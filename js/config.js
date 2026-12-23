@@ -8,7 +8,7 @@ const CONFIG = {
   music: "song.mp3",
   about: "เขียนแนะนำตัว ประสบการณ์ และสไตล์งานของคุณตรงนี้",
   skills: ["After Effects", "Premiere Pro", "Photoshop"],
-  contacts: [ { label: "Facebook", url: "" }, { label: "Discord", url: "" }, { label: "Email", url: "" } ],
+  contacts: [ { label: "Facebook", url: "https://www.facebook.com/share/1CkhtjZ6nZ/?mibextid=wwXIfr" }, { label: "Discord", url: "https://discord.gg/nMNAAKqySf" }, { label: "Instagram", url: "https://www.instagram.com/sydneygetshitdonee?lqvp=YzNlZmdpcWRvZ2Vz&utm_source=qr" } ],
   // src: ไฟล์รูป (.jpg .png) หรือวิดีโอ (.mp4) ในโฟลเดอร์เดียวกัน, link: ลิงก์ผลงาน
   works: [
     { title: "Youngin (Motion)", type: "Motion", desc: "วิดีโอโมชัน", src: "works/video6.mp4", poster: "works/video6.webp", link: "" },
