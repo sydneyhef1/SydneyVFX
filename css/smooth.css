@@ -1,0 +1,10 @@
+/* ========== ลดภาระเครื่องให้ลื่นขึ้น (ต้องโหลดเป็นไฟล์สุดท้าย) ========== */
+/* เบลอพื้นหลังกินแรงมาก: เหลือไว้เฉพาะเมนู เครื่องเล่น และหน้าต่างผลงาน */
+.band,.chip,.btn,.card,.card.work,.ib,.pick,body #enter span{-webkit-backdrop-filter:none;backdrop-filter:none}
+#logo canvas{filter:none}
+.card.work{content-visibility:auto;contain-intrinsic-size:auto 340px}
+#snow,#trail{transform:translateZ(0)}
+@media (max-width:760px),(pointer:coarse){
+  header,#player,#player.mini,dialog{-webkit-backdrop-filter:none;backdrop-filter:none}
+  *{text-shadow:none!important}
+}
