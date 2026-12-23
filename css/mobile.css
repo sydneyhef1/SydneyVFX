@@ -1,0 +1,39 @@
+/* ========== สำหรับโทรศัพท์และจอสัมผัส ========== */
+#grid{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
+button,.btn,.chip,.pick,.card{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+
+@media (max-width:640px){
+  /* เมนูบน: แถวเดียว ปัดซ้ายขวาได้ */
+  header{flex-wrap:nowrap;justify-content:flex-start;border-radius:99px;width:calc(100% - 16px);padding:5px;overflow-x:auto;scrollbar-width:none}
+  header>a{display:none}
+  header .links{flex-wrap:nowrap;margin:0 auto}
+  header .chip{white-space:nowrap;padding:11px 12px;font-size:13px}
+  main{padding:80px 16px 40px;gap:18px}
+  #logo{width:100%;height:clamp(200px,32svh,280px)}
+  .sub{gap:10px;letter-spacing:.2em;text-align:center}
+  .sub::before,.sub::after{width:24px}
+  main>.links{width:100%;flex-direction:column}
+  main>.links .btn{width:100%;text-align:center}
+  .band{width:calc(100% - 20px);padding:30px 14px;border-radius:28px}
+  /* เว้นที่ท้ายหน้าไม่ให้เครื่องเล่นเพลงบัง */
+  #contact{margin-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+  #player,#player.mini{left:8px;right:8px;width:auto;bottom:calc(8px + env(safe-area-inset-bottom,0px));max-height:75svh;overflow-y:auto}
+  #reopen{bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+}
+
+/* จอสัมผัส: ปุ่มใหญ่ขึ้น ไม่ค้างเอฟเฟกต์ hover และลดเบลอให้ลื่นขึ้น */
+@media (hover:none) and (pointer:coarse){
+  .ib{width:44px;height:44px}
+  #seek{height:6px}
+  #seek::-webkit-slider-thumb{width:20px;height:20px}
+  .card:hover,.btn:hover{transform:none}
+  .work:hover img,.work:hover video,.work:hover .ph{transform:none}
+  .card:active,.btn:active{transform:scale(.96)}
+  :root{--blur:blur(12px) saturate(160%)}
+}
+
+/* มือถือแนวนอน */
+@media (orientation:landscape) and (max-height:500px){
+  main{padding-top:70px}
+  #logo{height:48svh}
+}

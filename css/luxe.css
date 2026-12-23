@@ -1,0 +1,21 @@
+/* ========== สไตล์หรู (ใช้ชุดสีเดิม) ========== */
+:root{--f:"Prompt",system-ui,sans-serif;--serif:var(--f)}
+header .chip{border-color:transparent;font-weight:600;letter-spacing:.06em}
+header>a.chip{font-family:var(--serif);font-size:18px;letter-spacing:.14em}
+.sub{letter-spacing:.5em}
+.sub::before,.sub::after{background:linear-gradient(90deg,transparent,#bfe9ff,transparent);width:80px}
+.band{border-radius:20px;margin-bottom:56px;padding-block:56px}
+.band h2{font-family:var(--serif);font-size:clamp(32px,5vw,46px);font-weight:600;letter-spacing:.04em;color:var(--ice)}
+.band h2::after{width:90px;height:1px;background:linear-gradient(90deg,transparent,#bfe9ff,transparent)}
+.card.work{border-radius:14px;padding:8px 8px 16px}
+.card.work:hover{box-shadow:0 24px 60px #000b,0 0 24px #9fd4ff33}
+.work img,.work video,.ph{border-radius:8px}
+.work b{font-family:var(--serif);font-size:20px;letter-spacing:.02em}
+.work small{text-transform:uppercase;letter-spacing:.3em}
+#feature video{display:block;width:min(560px,100%);margin:0 auto;border-radius:12px;border:1px solid #bfe9ff;box-shadow:0 30px 80px #000c}
+#view{border-radius:20px}
+#vtitle{font-family:var(--serif);font-size:28px;margin-top:0}
+.nav{display:flex;justify-content:space-between;margin-bottom:12px}
+.reveal{opacity:0;translate:0 30px}
+.band,.reveal{transition:opacity .8s,translate .8s cubic-bezier(.2,.8,.2,1)}
+.nav .ib{width:auto;min-width:88px;padding:0 18px;border-radius:99px;font-weight:600}
